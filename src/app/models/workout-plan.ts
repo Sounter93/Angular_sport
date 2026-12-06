@@ -19,6 +19,6 @@ export interface WorkoutPlan {
     timeLimitMin: number;
     warmupMin: number;
     days: TrainingDay[];
-    createAt: Date;
+    createdAt: Date;
 }
 
