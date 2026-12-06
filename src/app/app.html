@@ -1,7 +1,5 @@
-<h1>Baza ćwiczeń ({{ exercises().length }})</h1>
+<app-navbar />
 
-<ul>
-  @for (ex of exercises(); track ex.id) {
-    <li><b>{{ ex.name }}</b> – {{ ex.muscleGroup }}, {{ ex.equipment }}</li>
-  }
-</ul>
+<main>
+  <router-outlet />
+</main>

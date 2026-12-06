@@ -1,0 +1,21 @@
+nav {
+  display: flex;          /* linki w jednym rzędzie */
+  gap: 24px;              /* odstęp między linkami */
+  padding: 16px 32px;
+  background: #1f2937;    /* ciemne tło paska */
+}
+
+a {
+  color: #d1d5db;
+  text-decoration: none;  /* bez podkreślenia */
+  font-weight: 500;
+}
+
+a:hover {
+  color: white;           /* po najechaniu myszką */
+}
+
+a.active {
+  color: #34d399;         /* link aktualnej strony na zielono */
+  border-bottom: 2px solid #34d399;
+}
