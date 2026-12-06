@@ -1,0 +1,1296 @@
+{
+  "users": [
+    {
+      "id": 1,
+      "username": "karol",
+      "email": "karol@test.pl",
+      "password": "Haslo123"
+    }
+  ],
+  "exercises": [
+    {
+      "id": 1,
+      "name": "Wyciskanie sztangi na ławce płaskiej",
+      "muscleGroup": "klatka",
+      "category": "silowy",
+      "equipment": "sztanga",
+      "secondsPerRep": 3,
+      "description": "Łopatki ściągnięte, stopy mocno w podłodze. Opuść sztangę kontrolowanie do dolnej części klatki i wypchnij do wyprostu rąk."
+    },
+    {
+      "id": 2,
+      "name": "Wyciskanie sztangi na ławce skośnej dodatniej",
+      "muscleGroup": "klatka",
+      "category": "hipertrofia",
+      "equipment": "sztanga",
+      "secondsPerRep": 3,
+      "description": "Ławka ustawiona pod kątem 30–45°. Sztangę opuszczasz na górną część klatki, łokcie lekko pod tułowiem."
+    },
+    {
+      "id": 3,
+      "name": "Wyciskanie sztangi na ławce skośnej ujemnej",
+      "muscleGroup": "klatka",
+      "category": "hipertrofia",
+      "equipment": "sztanga",
+      "secondsPerRep": 3,
+      "description": "Głowa niżej niż biodra, nogi zablokowane pod wałkami. Opuść sztangę na dolną część klatki i wypchnij w górę."
+    },
+    {
+      "id": 4,
+      "name": "Wyciskanie hantli na ławce płaskiej",
+      "muscleGroup": "klatka",
+      "category": "hipertrofia",
+      "equipment": "hantle",
+      "secondsPerRep": 3,
+      "description": "Hantle na wysokości klatki, łopatki ściągnięte. Wypchnij hantle w górę lekkim łukiem, nie uderzając nimi o siebie."
+    },
+    {
+      "id": 5,
+      "name": "Wyciskanie hantli na ławce skośnej dodatniej (15–30°)",
+      "muscleGroup": "klatka",
+      "category": "hipertrofia",
+      "equipment": "hantle",
+      "secondsPerRep": 3,
+      "description": "Lekki skos chroni barki i mostek. Opuszczaj hantle płynnie z pełną kontrolą toru ruchu i wypychaj do wyprostu."
+    },
+    {
+      "id": 6,
+      "name": "Rozpiętki z hantlami na ławce płaskiej",
+      "muscleGroup": "klatka",
+      "category": "hipertrofia",
+      "equipment": "hantle",
+      "secondsPerRep": 3,
+      "description": "Ręce lekko ugięte w łokciach przez cały ruch. Rozłóż ramiona szeroko do uczucia rozciągnięcia klatki i zbierz hantle nad mostkiem."
+    },
+    {
+      "id": 7,
+      "name": "Rozpiętki w bramie z linkami wyciągu",
+      "muscleGroup": "klatka",
+      "category": "hipertrofia",
+      "equipment": "wyciąg",
+      "secondsPerRep": 3,
+      "description": "Stań w środku bramy, lekki wykrok. Prowadź uchwyty łukiem przed siebie i wracaj powoli, bez szarpania przy nawrocie."
+    },
+    {
+      "id": 8,
+      "name": "Rozpiętki na maszynie Butterfly",
+      "muscleGroup": "klatka",
+      "category": "hipertrofia",
+      "equipment": "maszyna",
+      "secondsPerRep": 3,
+      "description": "Plecy przy oparciu, uchwyty na wysokości klatki. Zbierz ramiona przed sobą z wydechem i wróć kontrolowanie."
+    },
+    {
+      "id": 9,
+      "name": "Krzyżowanie linek wyciągu z dołu do góry",
+      "muscleGroup": "klatka",
+      "category": "hipertrofia",
+      "equipment": "wyciąg",
+      "secondsPerRep": 3,
+      "description": "Uchwyty z dolnych bloczków prowadzisz łukiem w górę do wysokości twarzy. Akcentuje górną część klatki."
+    },
+    {
+      "id": 10,
+      "name": "Wyciskanie na maszynie siedząc (chest press)",
+      "muscleGroup": "klatka",
+      "category": "hipertrofia",
+      "equipment": "maszyna",
+      "secondsPerRep": 3,
+      "description": "Uchwyty na wysokości środka klatki. Wypchnij je przed siebie bez blokowania łokci i wróć powoli."
+    },
+    {
+      "id": 11,
+      "name": "Wyciskanie na ławce w maszynie Smitha",
+      "muscleGroup": "klatka",
+      "category": "silowy",
+      "equipment": "maszyna",
+      "secondsPerRep": 3,
+      "description": "Sztanga prowadzona w szynach. Ustaw ławkę tak, by gryf schodził na dolną część klatki, i wyciskaj jak na ławce płaskiej."
+    },
+    {
+      "id": 12,
+      "name": "Przenoszenie hantla za głowę (pullover)",
+      "muscleGroup": "klatka",
+      "category": "hipertrofia",
+      "equipment": "hantle",
+      "secondsPerRep": 3,
+      "description": "Leżąc w poprzek ławki, trzymaj hantel oburącz nad klatką. Przenieś go łukiem za głowę i wróć, ręce lekko ugięte."
+    },
+    {
+      "id": 13,
+      "name": "Pompki klasyczne",
+      "muscleGroup": "klatka",
+      "category": "wytrzymalosc",
+      "equipment": "masa ciała",
+      "secondsPerRep": 2,
+      "description": "Dłonie nieco szerzej niż barki, ciało w jednej linii. Opuść klatkę prawie do podłogi i wypchnij się do góry."
+    },
+    {
+      "id": 14,
+      "name": "Pompki na podwyższeniu (nogi wyżej)",
+      "muscleGroup": "klatka",
+      "category": "wytrzymalosc",
+      "equipment": "masa ciała",
+      "secondsPerRep": 2,
+      "description": "Stopy na ławce lub skrzyni, dłonie na podłodze. Wersja trudniejsza, mocniej angażuje górną część klatki i barki."
+    },
+    {
+      "id": 15,
+      "name": "Pompki asymetryczne (archer)",
+      "muscleGroup": "klatka",
+      "category": "hipertrofia",
+      "equipment": "masa ciała",
+      "secondsPerRep": 3,
+      "description": "Szeroki rozstaw dłoni. Przenosisz ciężar ciała na jedną rękę, druga prawie wyprostowana, i zmieniasz strony."
+    },
+    {
+      "id": 16,
+      "name": "Dipy na poręczach",
+      "muscleGroup": "klatka",
+      "category": "hipertrofia",
+      "equipment": "drążek/poręcze",
+      "secondsPerRep": 3,
+      "description": "Podpór na poręczach, tułów lekko pochylony do przodu. Zejdź do ok. 90° w łokciach i wypchnij się w górę."
+    },
+    {
+      "id": 17,
+      "name": "Dipy na poręczach z dodatkowym ciężarem",
+      "muscleGroup": "klatka",
+      "category": "silowy",
+      "equipment": "drążek/poręcze",
+      "secondsPerRep": 3,
+      "description": "Obciążenie na pasie. Schodzisz wyłącznie do kąta 90° w łokciu, głowa neutralnie, broda nie wciśnięta w klatkę."
+    },
+    {
+      "id": 18,
+      "name": "Martwy ciąg klasyczny",
+      "muscleGroup": "plecy",
+      "category": "silowy",
+      "equipment": "sztanga",
+      "secondsPerRep": 4,
+      "description": "Sztanga nad środkiem stopy, plecy proste, brzuch napięty. Podnieś sztangę, prostując jednocześnie biodra i kolana, gryf blisko nóg."
+    },
+    {
+      "id": 19,
+      "name": "Podciąganie na drążku nachwytem",
+      "muscleGroup": "plecy",
+      "category": "hipertrofia",
+      "equipment": "drążek/poręcze",
+      "secondsPerRep": 3,
+      "description": "Chwyt nieco szerzej niż barki. Z pełnego zwisu podciągnij się brodą nad drążek bez bujania i opuść się powoli."
+    },
+    {
+      "id": 20,
+      "name": "Podciąganie na drążku podchwytem",
+      "muscleGroup": "plecy",
+      "category": "hipertrofia",
+      "equipment": "drążek/poręcze",
+      "secondsPerRep": 3,
+      "description": "Dłonie skierowane do siebie, na szerokość barków. Mocno angażuje też biceps. Pełny zakres ruchu."
+    },
+    {
+      "id": 21,
+      "name": "Podciąganie na drążku chwytem neutralnym",
+      "muscleGroup": "plecy",
+      "category": "hipertrofia",
+      "equipment": "drążek/poręcze",
+      "secondsPerRep": 3,
+      "description": "Dłonie zwrócone do siebie na równoległych uchwytach. Najbardziej przyjazny dla barków wariant podciągania."
+    },
+    {
+      "id": 22,
+      "name": "Podciąganie na drążku – różne rozstawy dłoni",
+      "muscleGroup": "plecy",
+      "category": "hipertrofia",
+      "equipment": "drążek/poręcze",
+      "secondsPerRep": 3,
+      "description": "Zmieniaj rozstaw między seriami: szeroko akcentuje najszersze, wąsko dokłada pracy bicepsom."
+    },
+    {
+      "id": 23,
+      "name": "Podciąganie na drążku z dodatkowym ciężarem",
+      "muscleGroup": "plecy",
+      "category": "silowy",
+      "equipment": "drążek/poręcze",
+      "secondsPerRep": 3,
+      "description": "Obciążenie na pasie. Pełny zwis na dole (dekompresja), dynamiczne wyjście brodą nad drążek."
+    },
+    {
+      "id": 24,
+      "name": "Wiosłowanie odwrotne (australijskie podciąganie)",
+      "muscleGroup": "plecy",
+      "category": "wytrzymalosc",
+      "equipment": "drążek/poręcze",
+      "secondsPerRep": 3,
+      "description": "Leżąc pod nisko zawieszonym drążkiem, ciało proste jak deska. Przyciągnij klatkę do drążka, ściągając łopatki."
+    },
+    {
+      "id": 25,
+      "name": "Ściąganie drążka wyciągu górnego do klatki",
+      "muscleGroup": "plecy",
+      "category": "hipertrofia",
+      "equipment": "wyciąg",
+      "secondsPerRep": 3,
+      "description": "Szeroki chwyt nachwytem, lekko odchylony tułów. Ściągnij drążek do górnej części klatki, łokcie w dół."
+    },
+    {
+      "id": 26,
+      "name": "Ściąganie drążka wyciągu górnego podchwytem",
+      "muscleGroup": "plecy",
+      "category": "hipertrofia",
+      "equipment": "wyciąg",
+      "secondsPerRep": 3,
+      "description": "Wąski chwyt podchwytem. Ściągaj drążek do klatki, prowadząc łokcie blisko tułowia."
+    },
+    {
+      "id": 27,
+      "name": "Przyciąganie uchwytu wyciągu poziomego do brzucha siedząc",
+      "muscleGroup": "plecy",
+      "category": "hipertrofia",
+      "equipment": "wyciąg",
+      "secondsPerRep": 3,
+      "description": "Plecy proste, klatka otwarta. Ściągaj łopatki w dół i do kręgosłupa, bez ciągnięcia barkami do uszu."
+    },
+    {
+      "id": 28,
+      "name": "Wiosłowanie sztangą w opadzie tułowia",
+      "muscleGroup": "plecy",
+      "category": "hipertrofia",
+      "equipment": "sztanga",
+      "secondsPerRep": 3,
+      "description": "Tułów pochylony do ok. 45°, plecy proste. Przyciągnij sztangę do brzucha i opuść ją powoli."
+    },
+    {
+      "id": 29,
+      "name": "Wiosłowanie hantlem jednorącz w podporze",
+      "muscleGroup": "plecy",
+      "category": "hipertrofia",
+      "equipment": "hantle",
+      "secondsPerRep": 3,
+      "description": "Kolano i dłoń oparte o ławkę. Przyciągaj hantel do biodra, łokieć blisko tułowia, bez skręcania tułowia."
+    },
+    {
+      "id": 30,
+      "name": "Wiosłowanie na maszynie siedząc",
+      "muscleGroup": "plecy",
+      "category": "hipertrofia",
+      "equipment": "maszyna",
+      "secondsPerRep": 3,
+      "description": "Klatka oparta o podparcie. Przyciągnij uchwyty do siebie, ściągając łopatki, i wróć do pełnego wyprostu rąk."
+    },
+    {
+      "id": 31,
+      "name": "Wiosłowanie T-sztangą",
+      "muscleGroup": "plecy",
+      "category": "hipertrofia",
+      "equipment": "sztanga",
+      "secondsPerRep": 3,
+      "description": "Stojąc nad gryfem w opadzie, przyciągaj uchwyt do klatki. Plecy proste, ruch z łopatek, nie z zamachu."
+    },
+    {
+      "id": 32,
+      "name": "Ściąganie wyciągu prostymi rękami (narciarz)",
+      "muscleGroup": "plecy",
+      "category": "hipertrofia",
+      "equipment": "wyciąg",
+      "secondsPerRep": 3,
+      "description": "Stojąc przed wyciągiem górnym, ręce prawie proste. Ściągnij drążek łukiem do bioder, czując pracę najszerszych."
+    },
+    {
+      "id": 33,
+      "name": "Szrugsy z hantlami",
+      "muscleGroup": "plecy",
+      "category": "hipertrofia",
+      "equipment": "hantle",
+      "secondsPerRep": 2,
+      "description": "Hantle wzdłuż tułowia. Unieś barki prosto w górę do uszu, zatrzymaj na sekundę i opuść. Bez krążenia barkami."
+    },
+    {
+      "id": 34,
+      "name": "Wyprosty tułowia na ławce rzymskiej",
+      "muscleGroup": "plecy",
+      "category": "wytrzymalosc",
+      "equipment": "masa ciała",
+      "secondsPerRep": 3,
+      "description": "Biodra oparte o poduszkę. Opuść tułów i wróć do linii prostej z nogami, bez przeprostu w lędźwiach."
+    },
+    {
+      "id": 35,
+      "name": "Przysiad ze sztangą na plecach",
+      "muscleGroup": "nogi",
+      "category": "silowy",
+      "equipment": "sztanga",
+      "secondsPerRep": 3,
+      "description": "Sztanga na górnej części pleców, stopy na szerokość barków. Zejdź co najmniej do kąta prostego w kolanach, plecy proste."
+    },
+    {
+      "id": 36,
+      "name": "Przysiad przedni ze sztangą",
+      "muscleGroup": "nogi",
+      "category": "silowy",
+      "equipment": "sztanga",
+      "secondsPerRep": 3,
+      "description": "Sztanga na przedniej części barków, łokcie wysoko. Tułów bardziej pionowo niż w klasycznym przysiadzie."
+    },
+    {
+      "id": 37,
+      "name": "Goblet squat z kettlem",
+      "muscleGroup": "nogi",
+      "category": "hipertrofia",
+      "equipment": "kettlebell",
+      "secondsPerRep": 3,
+      "description": "Kettlebell trzymany przy klatce oburącz. Zejdź głęboko między kolana, łokcie w środku kolan, plecy proste."
+    },
+    {
+      "id": 38,
+      "name": "Suwnica skośna (leg press)",
+      "muscleGroup": "nogi",
+      "category": "hipertrofia",
+      "equipment": "maszyna",
+      "secondsPerRep": 3,
+      "description": "Pośladki i lędźwie trwale wciśnięte w oparcie. Opuszczaj platformę tylko do momentu, zanim miednica zacznie się odklejać."
+    },
+    {
+      "id": 39,
+      "name": "Hack przysiad na maszynie",
+      "muscleGroup": "nogi",
+      "category": "hipertrofia",
+      "equipment": "maszyna",
+      "secondsPerRep": 3,
+      "description": "Plecy oparte o oparcie, barki pod poduszkami. Zejdź głęboko w przysiad i wypchnij platformę piętami."
+    },
+    {
+      "id": 40,
+      "name": "Przysiad bułgarski z hantlami",
+      "muscleGroup": "nogi",
+      "category": "hipertrofia",
+      "equipment": "hantle",
+      "secondsPerRep": 3,
+      "description": "Tylna stopa oparta o ławkę. Opuść biodra w dół, przednie kolano w linii palców, i wróć do góry."
+    },
+    {
+      "id": 41,
+      "name": "Wykroki z hantlami w miejscu",
+      "muscleGroup": "nogi",
+      "category": "hipertrofia",
+      "equipment": "hantle",
+      "secondsPerRep": 3,
+      "description": "Duży krok do przodu, oba kolana zginają się do ok. 90°. Odepchnij się przednią nogą i wróć."
+    },
+    {
+      "id": 42,
+      "name": "Wykroki chodzone z hantlami",
+      "muscleGroup": "nogi",
+      "category": "wytrzymalosc",
+      "equipment": "hantle",
+      "secondsPerRep": 3,
+      "description": "Kolejne wykroki w marszu do przodu. Tułów pionowo, kroki równe."
+    },
+    {
+      "id": 43,
+      "name": "Wejścia na skrzynię z hantlami",
+      "muscleGroup": "nogi",
+      "category": "hipertrofia",
+      "equipment": "hantle",
+      "secondsPerRep": 3,
+      "description": "Postaw całą stopę na skrzyni i wejdź, prostując nogę. Schodź powoli, nie odbijając się dolną nogą."
+    },
+    {
+      "id": 44,
+      "name": "Wyprosty nóg na maszynie siedząc",
+      "muscleGroup": "nogi",
+      "category": "hipertrofia",
+      "equipment": "maszyna",
+      "secondsPerRep": 2,
+      "description": "Izolacja mięśnia czworogłowego. Wyprostuj nogi do pełnego spięcia, zatrzymaj na chwilę i opuszczaj powoli."
+    },
+    {
+      "id": 45,
+      "name": "Uginanie nóg leżąc na maszynie",
+      "muscleGroup": "nogi",
+      "category": "hipertrofia",
+      "equipment": "maszyna",
+      "secondsPerRep": 2,
+      "description": "Tył uda. Przyciągnij wałek do pośladków, 2 sekundy spięcia w szczycie i powolny powrót."
+    },
+    {
+      "id": 46,
+      "name": "Uginanie nóg siedząc na maszynie",
+      "muscleGroup": "nogi",
+      "category": "hipertrofia",
+      "equipment": "maszyna",
+      "secondsPerRep": 2,
+      "description": "Wałek nad kolanami blokuje uda. Uginaj nogi pod siebie i wracaj powoli do wyprostu."
+    },
+    {
+      "id": 47,
+      "name": "Rumuński martwy ciąg ze sztangą",
+      "muscleGroup": "nogi",
+      "category": "hipertrofia",
+      "equipment": "sztanga",
+      "secondsPerRep": 4,
+      "description": "Ruch bioder w tył, kolana miękkie, lędźwie zablokowane. Zejście tuż pod kolana i mocny wyprost z pośladków."
+    },
+    {
+      "id": 48,
+      "name": "Rumuński martwy ciąg z hantlami",
+      "muscleGroup": "nogi",
+      "category": "hipertrofia",
+      "equipment": "hantle",
+      "secondsPerRep": 4,
+      "description": "Hantle blisko ud. Wypychaj biodra w tył, plecy proste, aż poczujesz rozciągnięcie tyłu uda, i wróć napinając pośladki."
+    },
+    {
+      "id": 49,
+      "name": "Przywodzenie nóg na maszynie",
+      "muscleGroup": "nogi",
+      "category": "hipertrofia",
+      "equipment": "maszyna",
+      "secondsPerRep": 2,
+      "description": "Siedząc, ściskasz poduszki udami do środka. Wracaj powoli, kontrolując rozciągnięcie."
+    },
+    {
+      "id": 50,
+      "name": "Przysiad z masą ciała",
+      "muscleGroup": "nogi",
+      "category": "wytrzymalosc",
+      "equipment": "masa ciała",
+      "secondsPerRep": 2,
+      "description": "Ręce przed sobą dla równowagi. Pełny przysiad, pięty na podłodze, plecy proste."
+    },
+    {
+      "id": 51,
+      "name": "Krzesełko przy ścianie",
+      "muscleGroup": "nogi",
+      "category": "wytrzymalosc",
+      "equipment": "masa ciała",
+      "secondsPerRep": 1,
+      "description": "Plecy oparte o ścianę, kolana zgięte pod kątem prostym. Utrzymaj pozycję. Powtórzenia = sekundy."
+    },
+    {
+      "id": 52,
+      "name": "Hip thrust ze sztangą",
+      "muscleGroup": "pośladki",
+      "category": "hipertrofia",
+      "equipment": "sztanga",
+      "secondsPerRep": 3,
+      "description": "Łopatki oparte o ławkę, sztanga na biodrach. Wypchnij biodra w górę do linii prostej i mocno spnij pośladki."
+    },
+    {
+      "id": 53,
+      "name": "Mostek biodrowy",
+      "muscleGroup": "pośladki",
+      "category": "wytrzymalosc",
+      "equipment": "masa ciała",
+      "secondsPerRep": 2,
+      "description": "Leżąc na plecach, stopy blisko pośladków. Unieś biodra, spinając pośladki, bez wyginania lędźwi."
+    },
+    {
+      "id": 54,
+      "name": "Mostek Cooka",
+      "muscleGroup": "pośladki",
+      "category": "wytrzymalosc",
+      "equipment": "masa ciała",
+      "secondsPerRep": 3,
+      "description": "Kolano jednej nogi dociśnięte do klatki rękami, uniesienie biodra z pięty drugiej nogi na kilka cm. Czysty wyprost z pośladka, pauza na szczycie."
+    },
+    {
+      "id": 55,
+      "name": "Odwodzenie nogi w tył na wyciągu",
+      "muscleGroup": "pośladki",
+      "category": "hipertrofia",
+      "equipment": "wyciąg",
+      "secondsPerRep": 2,
+      "description": "Mankiet na kostce, tułów lekko pochylony. Odprowadź nogę w tył siłą pośladka, bez wyginania pleców."
+    },
+    {
+      "id": 56,
+      "name": "Odwodzenie nóg na maszynie",
+      "muscleGroup": "pośladki",
+      "category": "hipertrofia",
+      "equipment": "maszyna",
+      "secondsPerRep": 2,
+      "description": "Siedząc, rozpychaj poduszki na zewnątrz. Pracuje boczna część pośladków."
+    },
+    {
+      "id": 57,
+      "name": "Kettlebell swing",
+      "muscleGroup": "pośladki",
+      "category": "wytrzymalosc",
+      "equipment": "kettlebell",
+      "secondsPerRep": 2,
+      "description": "Ruch z bioder, nie z ramion. Wypchnij biodra do przodu, kettlebell leci do wysokości klatki."
+    },
+    {
+      "id": 58,
+      "name": "Wspięcia na palce stojąc",
+      "muscleGroup": "łydki",
+      "category": "hipertrofia",
+      "equipment": "maszyna",
+      "secondsPerRep": 2,
+      "description": "Pełny zakres: pauza 2 sekundy na rozciągnięciu na dole, potem wspięcie jak najwyżej."
+    },
+    {
+      "id": 59,
+      "name": "Wspięcia na palce siedząc",
+      "muscleGroup": "łydki",
+      "category": "hipertrofia",
+      "equipment": "maszyna",
+      "secondsPerRep": 2,
+      "description": "Poduszka na udach. Akcentuje głębszą część łydki. Pełny zakres ruchu."
+    },
+    {
+      "id": 60,
+      "name": "Wspięcia na palce na suwnicy",
+      "muscleGroup": "łydki",
+      "category": "hipertrofia",
+      "equipment": "maszyna",
+      "secondsPerRep": 2,
+      "description": "Przednia część stóp na dole platformy. Wypychaj platformę samymi palcami, kolana proste."
+    },
+    {
+      "id": 61,
+      "name": "Wyciskanie żołnierskie (OHP)",
+      "muscleGroup": "barki",
+      "category": "silowy",
+      "equipment": "sztanga",
+      "secondsPerRep": 3,
+      "description": "Stojąc, sztanga na wysokości obojczyków. Wypchnij ją nad głowę, napinając brzuch i pośladki, bez odchylania tułowia."
+    },
+    {
+      "id": 62,
+      "name": "Wyciskanie hantli nad głowę siedząc",
+      "muscleGroup": "barki",
+      "category": "hipertrofia",
+      "equipment": "hantle",
+      "secondsPerRep": 3,
+      "description": "Plecy oparte, hantle na wysokości barków. Wypchnij je nad głowę i opuść kontrolowanie."
+    },
+    {
+      "id": 63,
+      "name": "Arnoldki",
+      "muscleGroup": "barki",
+      "category": "hipertrofia",
+      "equipment": "hantle",
+      "secondsPerRep": 3,
+      "description": "Start z hantlami przed twarzą, dłonie do siebie. W trakcie wyciskania obracaj dłonie na zewnątrz."
+    },
+    {
+      "id": 64,
+      "name": "Wyciskanie na barki na maszynie",
+      "muscleGroup": "barki",
+      "category": "hipertrofia",
+      "equipment": "maszyna",
+      "secondsPerRep": 3,
+      "description": "Uchwyty na wysokości barków. Wypychaj je w górę bez blokowania łokci i wracaj powoli."
+    },
+    {
+      "id": 65,
+      "name": "Wznosy hantli bokiem",
+      "muscleGroup": "barki",
+      "category": "hipertrofia",
+      "equipment": "hantle",
+      "secondsPerRep": 2,
+      "description": "Łokcie lekko ugięte. Unieś hantle bokiem do wysokości barków, prowadząc ruch łokciami, i opuszczaj powoli."
+    },
+    {
+      "id": 66,
+      "name": "Wznosy bokiem na wyciągu jednorącz",
+      "muscleGroup": "barki",
+      "category": "hipertrofia",
+      "equipment": "wyciąg",
+      "secondsPerRep": 2,
+      "description": "Stań bokiem do wyciągu dolnego. Unoś uchwyt bokiem do wysokości barku, stałe napięcie przez cały ruch."
+    },
+    {
+      "id": 67,
+      "name": "Wznosy hantli w przód",
+      "muscleGroup": "barki",
+      "category": "hipertrofia",
+      "equipment": "hantle",
+      "secondsPerRep": 2,
+      "description": "Unieś hantle przed sobą do wysokości oczu, bez bujania tułowiem."
+    },
+    {
+      "id": 68,
+      "name": "Odwrotne rozpiętki w opadzie tułowia",
+      "muscleGroup": "barki",
+      "category": "hipertrofia",
+      "equipment": "hantle",
+      "secondsPerRep": 2,
+      "description": "Tułów pochylony prawie poziomo. Rozkładaj ramiona na boki, pracuje tylna część barków."
+    },
+    {
+      "id": 69,
+      "name": "Odwrotne rozpiętki na maszynie Butterfly",
+      "muscleGroup": "barki",
+      "category": "hipertrofia",
+      "equipment": "maszyna",
+      "secondsPerRep": 2,
+      "description": "Siedząc przodem do oparcia, odprowadzaj uchwyty w tył szerokim łukiem."
+    },
+    {
+      "id": 70,
+      "name": "Face pull na wyciągu",
+      "muscleGroup": "barki",
+      "category": "wytrzymalosc",
+      "equipment": "wyciąg",
+      "secondsPerRep": 2,
+      "description": "Linka ze sznurem na wysokości twarzy. Przyciągaj sznur do czoła, rozchylając dłonie i ściągając łopatki."
+    },
+    {
+      "id": 71,
+      "name": "Pompki w pozycji pike",
+      "muscleGroup": "barki",
+      "category": "wytrzymalosc",
+      "equipment": "masa ciała",
+      "secondsPerRep": 3,
+      "description": "Biodra wysoko, ciało w kształcie odwróconego V. Opuszczaj głowę w stronę podłogi między dłonie i wypychaj się."
+    },
+    {
+      "id": 72,
+      "name": "Uginanie ramion ze sztangą stojąc",
+      "muscleGroup": "biceps",
+      "category": "hipertrofia",
+      "equipment": "sztanga",
+      "secondsPerRep": 2,
+      "description": "Łokcie przy tułowiu, bez bujania. Ugnij ramiona do pełnego spięcia i opuszczaj powoli."
+    },
+    {
+      "id": 73,
+      "name": "Uginanie ramion ze sztangą łamaną",
+      "muscleGroup": "biceps",
+      "category": "hipertrofia",
+      "equipment": "sztanga",
+      "secondsPerRep": 2,
+      "description": "Łamany gryf odciąża nadgarstki. Łokcie nieruchomo przy bokach."
+    },
+    {
+      "id": 74,
+      "name": "Uginanie przedramion z hantlami z supinacją",
+      "muscleGroup": "biceps",
+      "category": "hipertrofia",
+      "equipment": "hantle",
+      "secondsPerRep": 2,
+      "description": "Start z dłońmi do ud, w trakcie uginania obracaj nadgarstek tak, by na górze mały palec był wyżej."
+    },
+    {
+      "id": 75,
+      "name": "Uginanie młotkowe z hantlami",
+      "muscleGroup": "biceps",
+      "category": "hipertrofia",
+      "equipment": "hantle",
+      "secondsPerRep": 2,
+      "description": "Chwyt neutralny, kciuki do góry. Pracuje też mięsień ramienny i przedramię."
+    },
+    {
+      "id": 76,
+      "name": "Uginanie na modlitewniku jednorącz z hantlem",
+      "muscleGroup": "biceps",
+      "category": "hipertrofia",
+      "equipment": "hantle",
+      "secondsPerRep": 2,
+      "description": "Ramię oparte o pulpit modlitewnika. Pełny wyprost na dole, bez odrywania łokcia."
+    },
+    {
+      "id": 77,
+      "name": "Uginanie na modlitewniku ze sztangą łamaną",
+      "muscleGroup": "biceps",
+      "category": "hipertrofia",
+      "equipment": "sztanga",
+      "secondsPerRep": 2,
+      "description": "Ramiona oparte o pulpit, uginaj gryf do brody i opuszczaj do prawie pełnego wyprostu."
+    },
+    {
+      "id": 78,
+      "name": "Uginanie ramion na wyciągu dolnym",
+      "muscleGroup": "biceps",
+      "category": "hipertrofia",
+      "equipment": "wyciąg",
+      "secondsPerRep": 2,
+      "description": "Stałe napięcie przez cały ruch. Łokcie przy tułowiu, prosty drążek lub sznur."
+    },
+    {
+      "id": 79,
+      "name": "Uginanie skoncentrowane siedząc",
+      "muscleGroup": "biceps",
+      "category": "hipertrofia",
+      "equipment": "hantle",
+      "secondsPerRep": 2,
+      "description": "Łokieć oparty o wewnętrzną stronę uda. Powolne, pełne uginanie jedną ręką."
+    },
+    {
+      "id": 80,
+      "name": "Prostowanie ramion na wyciągu ze sznurem",
+      "muscleGroup": "triceps",
+      "category": "hipertrofia",
+      "equipment": "wyciąg",
+      "secondsPerRep": 2,
+      "description": "Łokcie przy tułowiu. Prostuj ręce w dół i na dole rozchyl końce sznura na boki."
+    },
+    {
+      "id": 81,
+      "name": "Prostowanie ramion na wyciągu z drążkiem",
+      "muscleGroup": "triceps",
+      "category": "hipertrofia",
+      "equipment": "wyciąg",
+      "secondsPerRep": 2,
+      "description": "Prosty lub łamany drążek. Łokcie nieruchome, ruch tylko w stawie łokciowym."
+    },
+    {
+      "id": 82,
+      "name": "Prostowanie ramion na wyciągu podchwytem",
+      "muscleGroup": "triceps",
+      "category": "hipertrofia",
+      "equipment": "wyciąg",
+      "secondsPerRep": 2,
+      "description": "Drążek trzymany podchwytem. Prostuj ręce w dół, łokcie przy bokach."
+    },
+    {
+      "id": 83,
+      "name": "Wyciskanie francuskie sztangą łamaną leżąc",
+      "muscleGroup": "triceps",
+      "category": "hipertrofia",
+      "equipment": "sztanga",
+      "secondsPerRep": 3,
+      "description": "Leżąc na ławce, opuszczaj gryf w stronę czoła, łokcie skierowane w sufit. Prostuj ręce do góry."
+    },
+    {
+      "id": 84,
+      "name": "Wyciskanie francuskie hantlem oburącz nad głową",
+      "muscleGroup": "triceps",
+      "category": "hipertrofia",
+      "equipment": "hantle",
+      "secondsPerRep": 3,
+      "description": "Hantel trzymany oburącz za głową. Prostuj ręce w górę, łokcie blisko głowy."
+    },
+    {
+      "id": 85,
+      "name": "Wyciskanie sztangi wąsko na ławce",
+      "muscleGroup": "triceps",
+      "category": "silowy",
+      "equipment": "sztanga",
+      "secondsPerRep": 3,
+      "description": "Chwyt na szerokość barków, łokcie blisko tułowia. Opuść sztangę na dolną część klatki i wypchnij."
+    },
+    {
+      "id": 86,
+      "name": "Dipy na maszynie siedząc",
+      "muscleGroup": "triceps",
+      "category": "hipertrofia",
+      "equipment": "maszyna",
+      "secondsPerRep": 3,
+      "description": "Uchwyty po bokach tułowia. Wypychaj je w dół do wyprostu rąk i wracaj kontrolowanie."
+    },
+    {
+      "id": 87,
+      "name": "Pompki diamentowe",
+      "muscleGroup": "triceps",
+      "category": "wytrzymalosc",
+      "equipment": "masa ciała",
+      "secondsPerRep": 2,
+      "description": "Dłonie złączone pod klatką, palce tworzą romb. Łokcie blisko tułowia."
+    },
+    {
+      "id": 88,
+      "name": "Pompki w podporze tyłem na ławce",
+      "muscleGroup": "triceps",
+      "category": "wytrzymalosc",
+      "equipment": "masa ciała",
+      "secondsPerRep": 2,
+      "description": "Dłonie na krawędzi ławki za sobą. Opuszczaj biodra, zginając łokcie do ok. 90°, i wypychaj się."
+    },
+    {
+      "id": 89,
+      "name": "Prostowanie ramienia z hantlem w opadzie (kickback)",
+      "muscleGroup": "triceps",
+      "category": "hipertrofia",
+      "equipment": "hantle",
+      "secondsPerRep": 2,
+      "description": "Tułów pochylony, ramię równolegle do podłogi. Prostuj rękę w tył, ruch tylko w łokciu."
+    },
+    {
+      "id": 90,
+      "name": "Uginanie nadgarstków ze sztangą",
+      "muscleGroup": "przedramiona",
+      "category": "hipertrofia",
+      "equipment": "sztanga",
+      "secondsPerRep": 2,
+      "description": "Przedramiona oparte o uda, nadgarstki poza kolanami. Uginaj nadgarstki w górę i opuszczaj."
+    },
+    {
+      "id": 91,
+      "name": "Zwis na drążku",
+      "muscleGroup": "przedramiona",
+      "category": "wytrzymalosc",
+      "equipment": "drążek/poręcze",
+      "secondsPerRep": 1,
+      "description": "Pełny zwis na prostych rękach, barki lekko aktywne. Buduje chwyt i odciąża kręgosłup. Powtórzenia = sekundy."
+    },
+    {
+      "id": 92,
+      "name": "Wznosy miednicy w zwisie z hantlem między stopami",
+      "muscleGroup": "brzuch",
+      "category": "hipertrofia",
+      "equipment": "drążek/poręcze",
+      "secondsPerRep": 3,
+      "description": "Nogi ugięte w kolanach, hantel między stopami. Podwijasz miednicę, zbliżając łono do mostka. Zero zamachu."
+    },
+    {
+      "id": 93,
+      "name": "Unoszenie nóg w zwisie na drążku",
+      "muscleGroup": "brzuch",
+      "category": "hipertrofia",
+      "equipment": "drążek/poręcze",
+      "secondsPerRep": 3,
+      "description": "Z pełnego zwisu unoś proste lub ugięte nogi do poziomu lub wyżej, bez bujania."
+    },
+    {
+      "id": 94,
+      "name": "Ab wheel rollout z kolan (kółko)",
+      "muscleGroup": "brzuch",
+      "category": "hipertrofia",
+      "equipment": "inne",
+      "secondsPerRep": 3,
+      "description": "Miednica podwinięta pod siebie. Wyjedź kółkiem do przodu, rozciągając brzuch, i wróć spięciem mięśni brzucha."
+    },
+    {
+      "id": 95,
+      "name": "Spięcia brzucha na wyciągu klęcząc (allahy)",
+      "muscleGroup": "brzuch",
+      "category": "hipertrofia",
+      "equipment": "wyciąg",
+      "secondsPerRep": 3,
+      "description": "Klęcząc przed wyciągiem, linka przy głowie. Zwijaj tułów w dół siłą brzucha, nie bioder."
+    },
+    {
+      "id": 96,
+      "name": "Brzuszki",
+      "muscleGroup": "brzuch",
+      "category": "wytrzymalosc",
+      "equipment": "masa ciała",
+      "secondsPerRep": 2,
+      "description": "Leżąc, stopy na podłodze. Unieś łopatki od podłogi, spinając brzuch, bez ciągnięcia za głowę."
+    },
+    {
+      "id": 97,
+      "name": "Rosyjskie skręty",
+      "muscleGroup": "brzuch",
+      "category": "wytrzymalosc",
+      "equipment": "masa ciała",
+      "secondsPerRep": 2,
+      "description": "Siedząc z odchylonym tułowiem, skręcaj tułów na boki, dotykając dłońmi podłogi."
+    },
+    {
+      "id": 98,
+      "name": "Deska (plank)",
+      "muscleGroup": "brzuch",
+      "category": "wytrzymalosc",
+      "equipment": "masa ciała",
+      "secondsPerRep": 1,
+      "description": "Podpór na przedramionach, ciało w jednej linii, brzuch i pośladki napięte. Powtórzenia = sekundy."
+    },
+    {
+      "id": 99,
+      "name": "RKC plank aktywny",
+      "muscleGroup": "brzuch",
+      "category": "wytrzymalosc",
+      "equipment": "masa ciała",
+      "secondsPerRep": 1,
+      "description": "Deska z maksymalnym napięciem: przyciągasz łokcie do palców stóp i zaciskasz pośladki. Jakość ponad czas. Powtórzenia = sekundy."
+    },
+    {
+      "id": 100,
+      "name": "Deska boczna",
+      "muscleGroup": "brzuch",
+      "category": "wytrzymalosc",
+      "equipment": "masa ciała",
+      "secondsPerRep": 1,
+      "description": "Podpór bokiem na przedramieniu, biodra wysoko, ciało w linii. Powtórzenia = sekundy."
+    },
+    {
+      "id": 101,
+      "name": "Hollow hold",
+      "muscleGroup": "brzuch",
+      "category": "wytrzymalosc",
+      "equipment": "masa ciała",
+      "secondsPerRep": 1,
+      "description": "Leżąc na plecach, unieś łopatki i proste nogi nad podłogę, lędźwie dociśnięte do podłogi. Powtórzenia = sekundy."
+    },
+    {
+      "id": 102,
+      "name": "Bird-dog",
+      "muscleGroup": "brzuch",
+      "category": "wytrzymalosc",
+      "equipment": "masa ciała",
+      "secondsPerRep": 4,
+      "description": "W klęku podpartym wyprostuj rękę i przeciwległą nogę w linii tułowia, bez wyginania lędźwi. Pauza kilka sekund."
+    },
+    {
+      "id": 103,
+      "name": "Dead bug",
+      "muscleGroup": "brzuch",
+      "category": "wytrzymalosc",
+      "equipment": "masa ciała",
+      "secondsPerRep": 3,
+      "description": "Leżąc na plecach, ręce i nogi w górze. Opuszczaj przeciwległą rękę i nogę, lędźwie przy podłodze."
+    },
+    {
+      "id": 104,
+      "name": "Pallof press na wyciągu",
+      "muscleGroup": "brzuch",
+      "category": "wytrzymalosc",
+      "equipment": "wyciąg",
+      "secondsPerRep": 3,
+      "description": "Stań bokiem do wyciągu, uchwyt przy mostku. Wypchnij go przed siebie i utrzymaj, opierając się skrętowi tułowia."
+    },
+    {
+      "id": 105,
+      "name": "Pallof press z gumą",
+      "muscleGroup": "brzuch",
+      "category": "wytrzymalosc",
+      "equipment": "guma",
+      "secondsPerRep": 3,
+      "description": "Guma przypięta bokiem na wysokości mostka. Wypychaj dłonie przed siebie, ciało całkowicie nieruchome."
+    },
+    {
+      "id": 106,
+      "name": "Spacer farmera jednorącz (suitcase carry)",
+      "muscleGroup": "brzuch",
+      "category": "wytrzymalosc",
+      "equipment": "hantle",
+      "secondsPerRep": 1,
+      "description": "Ciężki hantel w jednej ręce. Idź wyprostowany, barki w poziomie, bez przechylania się na bok. Powtórzenia = metry."
+    },
+    {
+      "id": 107,
+      "name": "Spacer farmera",
+      "muscleGroup": "przedramiona",
+      "category": "wytrzymalosc",
+      "equipment": "hantle",
+      "secondsPerRep": 1,
+      "description": "Ciężkie hantle w obu rękach. Idź wyprostowany krótkimi krokami, brzuch napięty. Powtórzenia = metry."
+    },
+    {
+      "id": 108,
+      "name": "Burpees",
+      "muscleGroup": "całe ciało",
+      "category": "cardio",
+      "equipment": "masa ciała",
+      "secondsPerRep": 3,
+      "description": "Przysiad, wyrzut nóg do podporu, pompka, powrót do przysiadu i wyskok w górę."
+    },
+    {
+      "id": 109,
+      "name": "Pajacyki",
+      "muscleGroup": "całe ciało",
+      "category": "cardio",
+      "equipment": "masa ciała",
+      "secondsPerRep": 1,
+      "description": "Skacząc, rozstawiaj nogi i unoś ręce nad głowę, potem wracaj do pozycji wyjściowej."
+    },
+    {
+      "id": 110,
+      "name": "Wspinaczka górska (mountain climbers)",
+      "muscleGroup": "całe ciało",
+      "category": "cardio",
+      "equipment": "masa ciała",
+      "secondsPerRep": 1,
+      "description": "W podporze przodem dynamicznie przyciągaj kolana na zmianę do klatki."
+    },
+    {
+      "id": 111,
+      "name": "Skakanka",
+      "muscleGroup": "całe ciało",
+      "category": "cardio",
+      "equipment": "inne",
+      "secondsPerRep": 1,
+      "description": "Skacz nisko na przodzie stóp, kręcąc skakanką nadgarstkami. Powtórzenia = sekundy."
+    },
+    {
+      "id": 112,
+      "name": "Wskoki na skrzynię",
+      "muscleGroup": "nogi",
+      "category": "cardio",
+      "equipment": "inne",
+      "secondsPerRep": 3,
+      "description": "Wyskocz obunóż na skrzynię, wyląduj miękko w półprzysiadzie i zejdź."
+    },
+    {
+      "id": 113,
+      "name": "Thrusters ze sztangą",
+      "muscleGroup": "całe ciało",
+      "category": "wytrzymalosc",
+      "equipment": "sztanga",
+      "secondsPerRep": 3,
+      "description": "Przysiad przedni połączony z wyciśnięciem sztangi nad głowę jednym płynnym ruchem."
+    },
+    {
+      "id": 114,
+      "name": "Marszobieg (1 min trucht / 2 min marsz)",
+      "muscleGroup": "cardio",
+      "category": "cardio",
+      "equipment": "masa ciała",
+      "secondsPerRep": 60,
+      "description": "Cykle 1 minuty spokojnego truchtu i 2 minut marszu, na miękkim podłożu i w amortyzowanych butach. Powtórzenia = minuty."
+    },
+    {
+      "id": 115,
+      "name": "Bieg spokojny",
+      "muscleGroup": "cardio",
+      "category": "cardio",
+      "equipment": "masa ciała",
+      "secondsPerRep": 60,
+      "description": "Bieg w tempie pozwalającym swobodnie rozmawiać. Powtórzenia = minuty."
+    },
+    {
+      "id": 116,
+      "name": "Spacer tlenowy",
+      "muscleGroup": "cardio",
+      "category": "cardio",
+      "equipment": "masa ciała",
+      "secondsPerRep": 60,
+      "description": "Energiczny spacer na świeżym powietrzu. Powtórzenia = minuty."
+    },
+    {
+      "id": 117,
+      "name": "Rower stacjonarny",
+      "muscleGroup": "cardio",
+      "category": "cardio",
+      "equipment": "maszyna",
+      "secondsPerRep": 60,
+      "description": "Jazda w równym tempie, siodełko ustawione tak, by noga na dole była prawie wyprostowana. Powtórzenia = minuty."
+    },
+    {
+      "id": 118,
+      "name": "Ergometr wioślarski",
+      "muscleGroup": "cardio",
+      "category": "cardio",
+      "equipment": "maszyna",
+      "secondsPerRep": 60,
+      "description": "Ruch zaczynasz z nóg, potem tułów, na końcu ręce. Powrót w odwrotnej kolejności. Powtórzenia = minuty."
+    },
+    {
+      "id": 119,
+      "name": "Orbitrek",
+      "muscleGroup": "cardio",
+      "category": "cardio",
+      "equipment": "maszyna",
+      "secondsPerRep": 60,
+      "description": "Płynny ruch bez odrywania stóp, plecy proste. Powtórzenia = minuty."
+    }
+  ],
+  "plans": [
+    {
+      "id": 1,
+      "userId": 1,
+      "name": "Rekompozycja – tydzień 1",
+      "type": "hipertrofia",
+      "timeLimitMin": 45,
+      "warmupMin": 10,
+      "createdAt": "2026-12-06T17:00:00.000Z",
+      "days": [
+        {
+          "dayOfWeek": 1,
+          "exercises": [
+            {
+              "exerciseId": 23,
+              "sets": 5,
+              "reps": 6,
+              "restSec": 120
+            },
+            {
+              "exerciseId": 48,
+              "sets": 4,
+              "reps": 8,
+              "restSec": 120
+            },
+            {
+              "exerciseId": 27,
+              "sets": 4,
+              "reps": 10,
+              "restSec": 90
+            },
+            {
+              "exerciseId": 92,
+              "sets": 4,
+              "reps": 10,
+              "restSec": 90
+            },
+            {
+              "exerciseId": 102,
+              "sets": 3,
+              "reps": 5,
+              "restSec": 60
+            }
+          ]
+        },
+        {
+          "dayOfWeek": 2,
+          "exercises": [
+            {
+              "exerciseId": 5,
+              "sets": 4,
+              "reps": 8,
+              "restSec": 90
+            },
+            {
+              "exerciseId": 17,
+              "sets": 5,
+              "reps": 6,
+              "restSec": 120
+            },
+            {
+              "exerciseId": 7,
+              "sets": 3,
+              "reps": 12,
+              "restSec": 60
+            },
+            {
+              "exerciseId": 106,
+              "sets": 4,
+              "reps": 35,
+              "restSec": 90
+            }
+          ]
+        },
+        {
+          "dayOfWeek": 3,
+          "exercises": [
+            {
+              "exerciseId": 74,
+              "sets": 4,
+              "reps": 10,
+              "restSec": 30
+            },
+            {
+              "exerciseId": 80,
+              "sets": 4,
+              "reps": 10,
+              "restSec": 30
+            },
+            {
+              "exerciseId": 76,
+              "sets": 4,
+              "reps": 10,
+              "restSec": 30
+            },
+            {
+              "exerciseId": 86,
+              "sets": 4,
+              "reps": 12,
+              "restSec": 30
+            },
+            {
+              "exerciseId": 94,
+              "sets": 4,
+              "reps": 8,
+              "restSec": 60
+            }
+          ]
+        },
+        {
+          "dayOfWeek": 4,
+          "exercises": [
+            {
+              "exerciseId": 38,
+              "sets": 4,
+              "reps": 10,
+              "restSec": 90
+            },
+            {
+              "exerciseId": 45,
+              "sets": 4,
+              "reps": 10,
+              "restSec": 90
+            },
+            {
+              "exerciseId": 44,
+              "sets": 4,
+              "reps": 12,
+              "restSec": 60
+            },
+            {
+              "exerciseId": 58,
+              "sets": 4,
+              "reps": 15,
+              "restSec": 60
+            },
+            {
+              "exerciseId": 54,
+              "sets": 3,
+              "reps": 8,
+              "restSec": 45
+            }
+          ]
+        },
+        {
+          "dayOfWeek": 5,
+          "exercises": [
+            {
+              "exerciseId": 22,
+              "sets": 4,
+              "reps": 8,
+              "restSec": 120
+            },
+            {
+              "exerciseId": 16,
+              "sets": 4,
+              "reps": 10,
+              "restSec": 90
+            },
+            {
+              "exerciseId": 104,
+              "sets": 3,
+              "reps": 12,
+              "restSec": 60
+            },
+            {
+              "exerciseId": 99,
+              "sets": 3,
+              "reps": 30,
+              "restSec": 60
+            }
+          ]
+        },
+        {
+          "dayOfWeek": 6,
+          "exercises": [
+            {
+              "exerciseId": 114,
+              "sets": 1,
+              "reps": 18,
+              "restSec": 0
+            }
+          ]
+        },
+        {
+          "dayOfWeek": 7,
+          "exercises": []
+        }
+      ]
+    }
+  ],
+  "weights": [
+    {
+      "id": 1,
+      "userId": 1,
+      "date": "2026-11-22T08:00:00.000Z",
+      "weight": 82.4,
+      "notes": "na czczo"
+    },
+    {
+      "id": 2,
+      "userId": 1,
+      "date": "2026-11-29T08:00:00.000Z",
+      "weight": 81.9
+    },
+    {
+      "id": 3,
+      "userId": 1,
+      "date": "2026-12-06T08:00:00.000Z",
+      "weight": 81.5,
+      "notes": "po cheat dayu"
+    }
+  ]
+}

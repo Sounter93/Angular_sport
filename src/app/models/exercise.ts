@@ -4,6 +4,7 @@ export interface Exercise {
     name: string;
     muscleGroup: string;
     category: TrainingType;
+    equipment: string;
     secondsPerRep: number;
     description: string;
 }
