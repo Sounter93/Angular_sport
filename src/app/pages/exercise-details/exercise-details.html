@@ -1,1 +1,15 @@
-<p>exercise-details works!</p>
+<a routerLink="/exercises" class="back">← Wróć do bazy ćwiczeń</a>
+
+@if (exercise(); as ex) {
+  <div class="details">
+    <h1>{{ ex.name }}</h1>
+    <p class="meta">{{ ex.muscleGroup }} · {{ ex.equipment }} · {{ ex.category }}</p>
+
+    <h3>Jak wykonać</h3>
+    <p>{{ ex.description }}</p>
+
+    <p class="meta">Czas jednego powtórzenia: ok. {{ ex.secondsPerRep }} s</p>
+  </div>
+} @else {
+  <p>Ładowanie...</p>
+}

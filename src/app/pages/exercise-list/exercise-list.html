@@ -1,1 +1,38 @@
-<p>exercise-list works!</p>
+<h1>Baza ćwiczeń</h1>
+<div class="filters">
+  <input #s placeholder="Szukaj po nazwie..." (input)="search.set(s.value)">
+
+  <select #mg (change)="muscleGroup.set(mg.value)">
+    <option value="">Wszystkie partie</option>
+    @for (m of muscleGroups(); track m) {
+      <option [value]="m">{{ m }}</option>
+    }
+  </select>
+
+  <select #cat (change)="category.set(cat.value)">
+    <option value="">Wszystkie typy</option>
+    <option value="silowy">Siłowy</option>
+    <option value="hipertrofia">Hipertrofia</option>
+    <option value="wytrzymalosc">Wytrzymałość</option>
+    <option value="cardio">Cardio</option>
+  </select>
+</div>
+
+<p class="count">Znaleziono: {{ filtered().length }}</p>
+<div class="grid">
+  @for (ex of filtered(); track ex.id) {
+    <a class="card" [routerLink]="['/exercises', ex.id]">
+      <h3>{{ ex.name }}</h3>
+      <p>{{ ex.muscleGroup }} · {{ ex.equipment }}</p>
+
+      @switch (ex.category) {
+        @case ('silowy') { <span class="badge silowy">Siłowy</span> }
+        @case ('hipertrofia') { <span class="badge hipertrofia">Hipertrofia</span> }
+        @case ('wytrzymalosc') { <span class="badge wytrzymalosc">Wytrzymałość</span> }
+        @case ('cardio') { <span class="badge cardio">Cardio</span> }
+      }
+    </a>
+  } @empty {
+    <p>Brak ćwiczeń do wyświetlenia.</p>
+  }
+</div>
