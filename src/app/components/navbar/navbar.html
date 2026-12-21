@@ -1,6 +1,15 @@
 <nav>
-  <a routerLink="/plans" routerLinkActive="active">Moje plany</a>
-  <a routerLink="/exercises" routerLinkActive="active">Baza ćwiczeń</a>
-  <a routerLink="/weights" routerLinkActive="active">Waga</a>
-  <a routerLink="/login" routerLinkActive="active">Logowanie</a>
+  @if (auth.currentUser(); as user) {
+    <a routerLink="/plans" routerLinkActive="active">Moje plany</a>
+    <a routerLink="/exercises" routerLinkActive="active">Baza ćwiczeń</a>
+    <a routerLink="/weights" routerLinkActive="active">Waga</a>
+
+    <span class="spacer"></span>
+    <span class="user">{{ user.username }}</span>
+    <button (click)="logout()">Wyloguj</button>
+  } @else {
+    <span class="spacer"></span>
+    <a routerLink="/login" routerLinkActive="active">Logowanie</a>
+    <a routerLink="/register" routerLinkActive="active">Rejestracja</a>
+  }
 </nav>

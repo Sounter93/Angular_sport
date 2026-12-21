@@ -5,6 +5,12 @@
       "username": "karol",
       "email": "karol@test.pl",
       "password": "Haslo123"
+    },
+    {
+      "username": "karol",
+      "email": "kpaszkowski.elk@gmail.com",
+      "password": "karol123",
+      "id": 2
     }
   ],
   "exercises": [
