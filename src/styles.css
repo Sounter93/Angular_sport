@@ -66,3 +66,5 @@ main {
 }
 
 .auth-card button:hover { background: #374151; }
+.over-limit { color: #dc2626 !important; font-weight: 600; }
+.near-limit { color: #b45309 !important; font-weight: 600; }

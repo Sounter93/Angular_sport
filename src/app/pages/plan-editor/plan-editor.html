@@ -40,7 +40,12 @@
 <p class="hint">Podpowiedź: {{ hint.text }}</p>
 <h2>Dni treningowe</h2>
 @for (day of form.controls.days.controls; track day) {
-  <app-day-editor [dayGroup]="day" [exercises]="exercises()" [type]="form.controls.type.value" />
+  <app-day-editor
+  [dayGroup]="day"
+  [exercises]="exercises()"
+  [type]="form.controls.type.value"
+  [timeLimitMin]="form.controls.timeLimitMin.value"
+  [warmupMin]="form.controls.warmupMin.value" />
 }
 
 @if (form.controls.days.touched && form.controls.days.invalid) {

@@ -1,5 +1,6 @@
 import { Injectable } from '@angular/core';
-import { TrainingType } from '../models/exercise';
+import { Exercise, TrainingType } from '../models/exercise';
+import { PlannedExercise } from '../models/workout-plan';
 
 export interface TrainingHint {
   sets: number;
@@ -31,5 +32,18 @@ export class WorkoutCalculatorService {
 
   getHint(type: TrainingType): TrainingHint {
     return this.hints[type];
+  }
+    // czas jednego ćwiczenia w sekundach
+  exerciseSeconds(planned: PlannedExercise, exercises: Exercise[]): number {
+    const exercise = exercises.find(e => e.id === planned.exerciseId);
+    const secondsPerRep = exercise?.secondsPerRep ?? 3;
+    return planned.sets * (planned.reps * secondsPerRep + planned.restSec);
+  }
+
+  // czas całego dnia: rozgrzewka + wszystkie ćwiczenia
+  daySeconds(plannedList: PlannedExercise[], exercises: Exercise[], warmupMin: number): number {
+    if (plannedList.length === 0) return 0;
+    const work = plannedList.reduce((sum, p) => sum + this.exerciseSeconds(p, exercises), 0);
+    return warmupMin * 60 + work;
   }
 }

@@ -9,7 +9,16 @@
   } @empty {
     <p class="rest">Przerwa</p>
   }
-
+  @if (rows.length > 0) {
+  <p class="time" [appTimeLimit]="seconds" [limitMin]="timeLimitMin">
+    Czas: {{ seconds | duration }} ·
+    @if (secondsLeft >= 0) {
+      zostało {{ secondsLeft | duration }}
+    } @else {
+      przekroczono limit o {{ -secondsLeft | duration }}
+    }
+  </p>
+}
   <select #sel (change)="addExercise(sel.value); sel.value = ''">
     <option value="">+ Dodaj ćwiczenie...</option>
     @for (ex of exercises; track ex.id) {
