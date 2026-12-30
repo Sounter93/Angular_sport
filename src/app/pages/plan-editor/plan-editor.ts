@@ -6,7 +6,8 @@ import { AuthService } from '../../services/auth';
 import { Exercise, TrainingType } from '../../models/exercise';               
 import { WorkoutPlan } from '../../models/workout-plan';
 import { createDayGroup } from '../../models/plan-form';                      
-import { DayEditor } from '../../components/day-editor/day-editor';           
+import { DayEditor } from '../../components/day-editor/day-editor';  
+import { TrainingHint, WorkoutCalculatorService } from '../../services/workout-calculator';
 
 @Component({
   selector: 'app-plan-editor',
@@ -41,6 +42,7 @@ export class PlanEditor implements OnInit {
     private auth: AuthService,
     private router: Router,
     private route: ActivatedRoute,
+    private calculator: WorkoutCalculatorService,
   ) {}
 
   ngOnInit(): void {
@@ -51,7 +53,9 @@ export class PlanEditor implements OnInit {
       this.api.getPlan(Number(id)).subscribe(plan => this.loadPlan(plan));
     }
   }
-
+  get hint(): TrainingHint {
+    return this.calculator.getHint(this.form.controls.type.value);
+  }
   // wpisuje dane planu do formularza
   private loadPlan(plan: WorkoutPlan): void {
     this.editedPlan.set(plan);

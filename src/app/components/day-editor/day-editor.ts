@@ -1,5 +1,6 @@
 import { Component, Input } from '@angular/core';
-import { Exercise } from '../../models/exercise';
+import { Exercise, TrainingType } from '../../models/exercise';
+import { WorkoutCalculatorService } from '../../services/workout-calculator';
 import { DayGroup, createExerciseGroup } from '../../models/plan-form';
 import { ExerciseRow } from '../exercise-row/exercise-row';
 
@@ -12,6 +13,9 @@ import { ExerciseRow } from '../exercise-row/exercise-row';
 export class DayEditor {
   @Input({ required: true }) dayGroup!: DayGroup;
   @Input() exercises: Exercise[] = [];
+  @Input() type: TrainingType = 'silowy';
+
+  constructor(private calculator: WorkoutCalculatorService) {}
 
   dayNames = ['Poniedziałek', 'Wtorek', 'Środa', 'Czwartek', 'Piątek', 'Sobota', 'Niedziela'];
 
@@ -30,8 +34,14 @@ export class DayEditor {
 
   addExercise(value: string): void {
     if (value === '') return;
+    const hint = this.calculator.getHint(this.type);
     this.rows.push(
-      createExerciseGroup({ exerciseId: Number(value), sets: 3, reps: 10, restSec: 90 })
+      createExerciseGroup({
+        exerciseId: Number(value),
+        sets: hint.sets,
+        reps: hint.reps,
+        restSec: hint.restSec,
+      })
     );
   }
 
