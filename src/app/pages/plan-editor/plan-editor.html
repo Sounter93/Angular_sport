@@ -1,1 +1,42 @@
-<p>plan-editor works!</p>
+<a routerLink="/plans">← Wróć do planów</a>
+<h1>Nowy plan</h1>
+
+<form [formGroup]="form" (ngSubmit)="onSubmit()">
+  <div class="box">
+    <label>
+      Nazwa planu
+      <input formControlName="name">
+      @if (form.controls.name.touched && form.controls.name.invalid) {
+        <small class="error">Podaj nazwę, minimum 3 znaki</small>
+      }
+    </label>
+
+    <label>
+      Typ treningu
+      <select formControlName="type">
+        <option value="silowy">Siłowy</option>
+        <option value="hipertrofia">Hipertrofia</option>
+        <option value="wytrzymalosc">Wytrzymałość</option>
+        <option value="cardio">Cardio</option>
+      </select>
+    </label>
+
+    <label>
+      Limit czasu (min)
+      <input type="number" formControlName="timeLimitMin">
+      @if (form.controls.timeLimitMin.touched && form.controls.timeLimitMin.invalid) {
+        <small class="error">Podaj od 10 do 240 minut</small>
+      }
+    </label>
+
+    <label>
+      Rozgrzewka (min)
+      <input type="number" formControlName="warmupMin">
+      @if (form.controls.warmupMin.touched && form.controls.warmupMin.invalid) {
+        <small class="error">Podaj od 0 do 60 minut</small>
+      }
+    </label>
+  </div>
+
+  <button type="submit" class="save">Zapisz plan</button>
+</form>
