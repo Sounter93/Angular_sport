@@ -1,5 +1,5 @@
 <a routerLink="/plans">← Wróć do planów</a>
-<h1>Nowy plan</h1>
+<h1>{{ editedPlan() ? 'Edycja planu' : 'Nowy plan' }}</h1>
 
 <form [formGroup]="form" (ngSubmit)="onSubmit()">
   <div class="box">

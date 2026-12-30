@@ -1,6 +1,6 @@
 import { Component, OnInit, signal } from '@angular/core';                    
 import { ReactiveFormsModule, FormArray, FormGroup, FormControl, Validators } from '@angular/forms'; 
-import { Router, RouterLink } from '@angular/router';
+import { ActivatedRoute, Router, RouterLink } from '@angular/router';
 import { ApiService } from '../../services/api';
 import { AuthService } from '../../services/auth';
 import { Exercise, TrainingType } from '../../models/exercise';               
@@ -16,7 +16,7 @@ import { DayEditor } from '../../components/day-editor/day-editor';
 })
 export class PlanEditor implements OnInit {                                   
   exercises = signal<Exercise[]>([]);                                        
-
+  editedPlan = signal<WorkoutPlan | null>(null);   // null = nowy plan
   form = new FormGroup({
     name: new FormControl('', {
       nonNullable: true,
@@ -40,10 +40,28 @@ export class PlanEditor implements OnInit {
     private api: ApiService,
     private auth: AuthService,
     private router: Router,
+    private route: ActivatedRoute,
   ) {}
 
-  ngOnInit(): void {                                                       
+  ngOnInit(): void {
     this.api.getExercises().subscribe(data => this.exercises.set(data));
+
+    const id = this.route.snapshot.paramMap.get('id');
+    if (id) {
+      this.api.getPlan(Number(id)).subscribe(plan => this.loadPlan(plan));
+    }
+  }
+
+  // wpisuje dane planu do formularza
+  private loadPlan(plan: WorkoutPlan): void {
+    this.editedPlan.set(plan);
+    this.form.patchValue({
+      name: plan.name,
+      type: plan.type,
+      timeLimitMin: plan.timeLimitMin,
+      warmupMin: plan.warmupMin,
+    });
+    this.form.setControl('days', new FormArray(plan.days.map(day => createDayGroup(day))));
   }
 
   onSubmit(): void {
@@ -53,12 +71,17 @@ export class PlanEditor implements OnInit {
       return;
     }
 
+    const edited = this.editedPlan();
     const plan: WorkoutPlan = {
-      ...this.form.getRawValue(),   
+      ...this.form.getRawValue(),
       userId: user.id,
-      createdAt: new Date(),        
+      createdAt: edited?.createdAt ?? new Date(),
     };
 
-    this.api.addPlan(plan).subscribe(() => this.router.navigate(['/plans']));
+    const request = edited
+      ? this.api.updatePlan({ ...plan, id: edited.id })   // edycja: PUT
+      : this.api.addPlan(plan);                           // nowy: POST
+
+    request.subscribe(() => this.router.navigate(['/plans']));
   }
 }
