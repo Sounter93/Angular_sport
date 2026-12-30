@@ -1275,6 +1275,82 @@
           "exercises": []
         }
       ]
+    },
+    {
+      "name": "siłowy",
+      "type": "silowy",
+      "timeLimitMin": 90,
+      "warmupMin": 10,
+      "days": [
+        {
+          "dayOfWeek": 1,
+          "exercises": [
+            {
+              "exerciseId": 17,
+              "sets": 3,
+              "reps": 6,
+              "restSec": 90
+            },
+            {
+              "exerciseId": 18,
+              "sets": 3,
+              "reps": 10,
+              "restSec": 90
+            },
+            {
+              "exerciseId": 18,
+              "sets": 3,
+              "reps": 10,
+              "restSec": 90
+            },
+            {
+              "exerciseId": 11,
+              "sets": 3,
+              "reps": 10,
+              "restSec": 90
+            },
+            {
+              "exerciseId": 5,
+              "sets": 3,
+              "reps": 10,
+              "restSec": 90
+            },
+            {
+              "exerciseId": 11,
+              "sets": 3,
+              "reps": 10,
+              "restSec": 90
+            }
+          ]
+        },
+        {
+          "dayOfWeek": 2,
+          "exercises": []
+        },
+        {
+          "dayOfWeek": 3,
+          "exercises": []
+        },
+        {
+          "dayOfWeek": 4,
+          "exercises": []
+        },
+        {
+          "dayOfWeek": 5,
+          "exercises": []
+        },
+        {
+          "dayOfWeek": 6,
+          "exercises": []
+        },
+        {
+          "dayOfWeek": 7,
+          "exercises": []
+        }
+      ],
+      "userId": 2,
+      "createdAt": "2026-12-30T21:24:23.577Z",
+      "id": 2
     }
   ],
   "weights": [

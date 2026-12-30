@@ -1,0 +1,7 @@
+<div class="row" [formGroup]="group">
+  <span class="name">{{ name }}</span>
+  <label>Serie <input type="number" formControlName="sets"></label>
+  <label>Powt. <input type="number" formControlName="reps"></label>
+  <label>Przerwa (s) <input type="number" formControlName="restSec"></label>
+  <button type="button" (click)="remove.emit()">Usuń</button>
+</div>

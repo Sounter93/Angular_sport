@@ -1,6 +1,6 @@
 import { TrainingType } from "./exercise";
 export interface PlannedExercise {
-    exerciseID: number;
+    exerciseId: number;
     sets: number;
     reps: number;
     restSec: number;

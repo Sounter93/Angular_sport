@@ -1,18 +1,22 @@
-import { Component } from '@angular/core';
-import { ReactiveFormsModule, FormGroup, FormControl, Validators } from '@angular/forms';
+import { Component, OnInit, signal } from '@angular/core';                    
+import { ReactiveFormsModule, FormArray, FormGroup, FormControl, Validators } from '@angular/forms'; 
 import { Router, RouterLink } from '@angular/router';
 import { ApiService } from '../../services/api';
 import { AuthService } from '../../services/auth';
-import { TrainingType } from '../../models/exercise';
+import { Exercise, TrainingType } from '../../models/exercise';               
 import { WorkoutPlan } from '../../models/workout-plan';
+import { createDayGroup } from '../../models/plan-form';                      
+import { DayEditor } from '../../components/day-editor/day-editor';           
 
 @Component({
   selector: 'app-plan-editor',
-  imports: [ReactiveFormsModule, RouterLink],
+  imports: [ReactiveFormsModule, RouterLink, DayEditor],                      
   templateUrl: './plan-editor.html',
   styleUrl: './plan-editor.css',
 })
-export class PlanEditor {
+export class PlanEditor implements OnInit {                                   
+  exercises = signal<Exercise[]>([]);                                        
+
   form = new FormGroup({
     name: new FormControl('', {
       nonNullable: true,
@@ -27,6 +31,9 @@ export class PlanEditor {
       nonNullable: true,
       validators: [Validators.required, Validators.min(0), Validators.max(60)],
     }),
+    days: new FormArray(                                                      
+      [1, 2, 3, 4, 5, 6, 7].map(n => createDayGroup({ dayOfWeek: n, exercises: [] }))
+    ),
   });
 
   constructor(
@@ -34,6 +41,10 @@ export class PlanEditor {
     private auth: AuthService,
     private router: Router,
   ) {}
+
+  ngOnInit(): void {                                                       
+    this.api.getExercises().subscribe(data => this.exercises.set(data));
+  }
 
   onSubmit(): void {
     const user = this.auth.currentUser();
@@ -43,10 +54,9 @@ export class PlanEditor {
     }
 
     const plan: WorkoutPlan = {
-      ...this.form.getRawValue(),
+      ...this.form.getRawValue(),   
       userId: user.id,
-      days: [1, 2, 3, 4, 5, 6, 7].map(n => ({ dayOfWeek: n, exercises: [] })),
-      createdAt: new Date(),
+      createdAt: new Date(),        
     };
 
     this.api.addPlan(plan).subscribe(() => this.router.navigate(['/plans']));

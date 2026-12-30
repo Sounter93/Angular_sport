@@ -37,6 +37,13 @@
       }
     </label>
   </div>
+<h2>Dni treningowe</h2>
+@for (day of form.controls.days.controls; track day) {
+  <app-day-editor [dayGroup]="day" [exercises]="exercises()" />
+}
 
+@if (form.controls.days.touched && form.controls.days.invalid) {
+  <p class="error">Popraw pola zaznaczone na czerwono</p>
+}
   <button type="submit" class="save">Zapisz plan</button>
 </form>

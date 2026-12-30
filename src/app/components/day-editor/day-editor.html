@@ -1,0 +1,19 @@
+<section class="day">
+  <h3>{{ dayName }}</h3>
+
+  @for (row of rows.controls; track row) {
+    <app-exercise-row
+      [group]="row"
+      [name]="exerciseName(row.controls.exerciseId.value)"
+      (remove)="removeExercise($index)" />
+  } @empty {
+    <p class="rest">Przerwa</p>
+  }
+
+  <select #sel (change)="addExercise(sel.value); sel.value = ''">
+    <option value="">+ Dodaj ćwiczenie...</option>
+    @for (ex of exercises; track ex.id) {
+      <option [value]="ex.id">{{ ex.muscleGroup }} – {{ ex.name }}</option>
+    }
+  </select>
+</section>
