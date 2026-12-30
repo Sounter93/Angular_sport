@@ -2,10 +2,11 @@ import { Component, OnInit, signal } from '@angular/core';
 import { ActivatedRoute, RouterLink } from '@angular/router';
 import { ApiService } from '../../services/api';
 import { Exercise } from '../../models/exercise';
+import { CategoryLabelPipe } from '../../pipes/category-label-pipe';
 
 @Component({
   selector: 'app-exercise-details',
-  imports: [RouterLink],
+  imports: [RouterLink, CategoryLabelPipe],
   templateUrl: './exercise-details.html',
   styleUrl: './exercise-details.css',
 })

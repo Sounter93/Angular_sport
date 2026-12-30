@@ -1,1 +1,38 @@
-<p>plan-list works!</p>
+<div class="header">
+  <h1>Moje plany</h1>
+  <a routerLink="/plans/new" class="btn-primary">+ Nowy plan</a>
+</div>
+
+<div class="sort">
+  <label>
+    Sortuj po:
+    <select #sb (change)="sortBy.set($any(sb.value))">
+      <option value="date">Dacie utworzenia</option>
+      <option value="name">Nazwie</option>
+    </select>
+  </label>
+  <button (click)="toggleDir()">
+    {{ sortDir() === 'asc' ? '↑ Rosnąco' : '↓ Malejąco' }}
+  </button>
+</div>
+
+<div class="list">
+  @for (plan of sorted(); track plan.id) {
+    <div class="plan-card">
+      <div>
+        <a [routerLink]="['/plans', plan.id]" class="plan-name">{{ plan.name }}</a>
+        <p class="meta">
+          {{ plan.type | categoryLabel }} ·
+          {{ trainingDays(plan) }} dni treningowych ·
+          utworzono {{ plan.createdAt | date: 'dd.MM.yyyy' }}
+        </p>
+      </div>
+      <div class="actions">
+        <a [routerLink]="['/plans', plan.id, 'edit']">Edytuj</a>
+        <button class="danger" (click)="deletePlan(plan)">Usuń</button>
+      </div>
+    </div>
+  } @empty {
+    <p>Nie masz jeszcze żadnych planów. Kliknij „Nowy plan”, żeby dodać pierwszy.</p>
+  }
+</div>
