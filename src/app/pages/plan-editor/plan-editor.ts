@@ -8,6 +8,7 @@ import { WorkoutPlan } from '../../models/workout-plan';
 import { createDayGroup } from '../../models/plan-form';                      
 import { DayEditor } from '../../components/day-editor/day-editor';  
 import { TrainingHint, WorkoutCalculatorService } from '../../services/workout-calculator';
+import { atLeastOneTrainingDay } from '../../validators/at-least-one-training-day';
 
 @Component({
   selector: 'app-plan-editor',
@@ -32,8 +33,9 @@ export class PlanEditor implements OnInit {
       nonNullable: true,
       validators: [Validators.required, Validators.min(0), Validators.max(60)],
     }),
-    days: new FormArray(                                                      
-      [1, 2, 3, 4, 5, 6, 7].map(n => createDayGroup({ dayOfWeek: n, exercises: [] }))
+    days: new FormArray(
+      [1, 2, 3, 4, 5, 6, 7].map(n => createDayGroup({ dayOfWeek: n, exercises: [] })),
+      atLeastOneTrainingDay
     ),
   });
 
@@ -65,7 +67,10 @@ export class PlanEditor implements OnInit {
       timeLimitMin: plan.timeLimitMin,
       warmupMin: plan.warmupMin,
     });
-    this.form.setControl('days', new FormArray(plan.days.map(day => createDayGroup(day))));
+    this.form.setControl(
+      'days',
+      new FormArray(plan.days.map(day => createDayGroup(day)), atLeastOneTrainingDay)
+    );
   }
 
   onSubmit(): void {
