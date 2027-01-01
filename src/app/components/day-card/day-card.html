@@ -1,0 +1,19 @@
+<div class="card">
+  <h3>{{ dayName }}</h3>
+
+  @if (day.exercises.length > 0) {
+    <ul>
+      @for (ex of day.exercises; track $index) {
+        <li>
+          <a [routerLink]="['/exercises', ex.exerciseId]">{{ exerciseName(ex.exerciseId) }}</a>
+          <span>{{ ex.sets }} × {{ ex.reps }}, przerwa {{ ex.restSec }} s</span>
+        </li>
+      }
+    </ul>
+    <p class="time" [appTimeLimit]="seconds" [limitMin]="timeLimitMin">
+      Czas: {{ seconds | duration }}
+    </p>
+  } @else {
+    <p class="rest">Przerwa</p>
+  }
+</div>

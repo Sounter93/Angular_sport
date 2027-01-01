@@ -1,0 +1,9 @@
+<div class="calendar">
+  @for (day of plan.days; track day.dayOfWeek) {
+    <app-day-card
+      [day]="day"
+      [exercises]="exercises"
+      [timeLimitMin]="plan.timeLimitMin"
+      [warmupMin]="plan.warmupMin" />
+  }
+</div>

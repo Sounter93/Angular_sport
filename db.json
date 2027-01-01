@@ -1351,6 +1351,83 @@
       "userId": 2,
       "createdAt": "2026-12-30T21:24:23.577Z",
       "id": 2
+    },
+    {
+      "name": "tests",
+      "type": "silowy",
+      "timeLimitMin": 60,
+      "warmupMin": 10,
+      "days": [
+        {
+          "dayOfWeek": 1,
+          "exercises": [
+            {
+              "exerciseId": 4,
+              "sets": 4,
+              "reps": 5,
+              "restSec": 180
+            },
+            {
+              "exerciseId": 15,
+              "sets": 4,
+              "reps": 5,
+              "restSec": 180
+            },
+            {
+              "exerciseId": 5,
+              "sets": 4,
+              "reps": 5,
+              "restSec": 180
+            },
+            {
+              "exerciseId": 9,
+              "sets": 4,
+              "reps": 5,
+              "restSec": 180
+            }
+          ]
+        },
+        {
+          "dayOfWeek": 2,
+          "exercises": [
+            {
+              "exerciseId": 11,
+              "sets": 4,
+              "reps": 5,
+              "restSec": 180
+            },
+            {
+              "exerciseId": 8,
+              "sets": 4,
+              "reps": 5,
+              "restSec": 180
+            }
+          ]
+        },
+        {
+          "dayOfWeek": 3,
+          "exercises": []
+        },
+        {
+          "dayOfWeek": 4,
+          "exercises": []
+        },
+        {
+          "dayOfWeek": 5,
+          "exercises": []
+        },
+        {
+          "dayOfWeek": 6,
+          "exercises": []
+        },
+        {
+          "dayOfWeek": 7,
+          "exercises": []
+        }
+      ],
+      "userId": 1,
+      "createdAt": "2027-01-01T14:55:23.060Z",
+      "id": 3
     }
   ],
   "weights": [

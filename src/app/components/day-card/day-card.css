@@ -1,0 +1,26 @@
+:host { display: block; }
+
+.card {
+  box-sizing: border-box;
+  height: 100%;
+  padding: 12px;
+  background: white;
+  border: 1px solid #e5e7eb;
+  border-radius: 12px;
+}
+
+h3 { margin: 0 0 8px; font-size: 15px; }
+ul { margin: 0; padding: 0; list-style: none; }
+li { padding: 6px 0; border-top: 1px solid #e5e7eb; font-size: 13px; }
+li a { display: block; color: #111827; font-weight: 500; text-decoration: none; }
+li a:hover { text-decoration: underline; }
+li span { color: #6b7280; }
+.time { margin: 8px 0 0; color: #047857; font-size: 13px; }
+.rest { color: #9ca3af; font-style: italic; }
+
+@media print {
+  .card { padding: 6px; border-color: #9ca3af; border-radius: 0; }
+  h3 { font-size: 12px; }
+  li, .time { font-size: 10px; }
+  li span { color: #374151; }
+}

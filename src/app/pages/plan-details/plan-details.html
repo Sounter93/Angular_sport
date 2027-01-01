@@ -1,1 +1,20 @@
-<p>plan-details works!</p>
+<a routerLink="/plans" class="no-print">← Wróć do planów</a>
+
+@if (plan(); as p) {
+  <div class="header">
+    <div>
+      <h1>{{ p.name }}</h1>
+      <p class="meta">
+        {{ p.type | categoryLabel }} · limit {{ p.timeLimitMin }} min · rozgrzewka {{ p.warmupMin }} min
+      </p>
+    </div>
+    <div class="actions no-print">
+      <a [routerLink]="['/plans', p.id, 'edit']">Edytuj</a>
+      <button (click)="print()">Drukuj</button>
+    </div>
+  </div>
+
+  <app-plan-calendar [plan]="p" [exercises]="exercises()" />
+} @else {
+  <p>Ładowanie...</p>
+}
