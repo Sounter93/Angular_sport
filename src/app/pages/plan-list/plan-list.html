@@ -23,7 +23,7 @@
         <a [routerLink]="['/plans', plan.id]" class="plan-name">{{ plan.name }}</a>
         <p class="meta">
           {{ plan.type | categoryLabel }} ·
-          {{ trainingDays(plan) }} dni treningowych ·
+          dni treningowe: {{ trainingDays(plan) }} ·
           utworzono {{ plan.createdAt | date: 'dd.MM.yyyy' }}
         </p>
       </div>

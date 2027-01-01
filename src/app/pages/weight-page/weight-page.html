@@ -1,1 +1,56 @@
-<p>weight-page works!</p>
+<h1>Dziennik wagi</h1>
+
+<div class="layout">
+  <form class="box" [formGroup]="form" (ngSubmit)="onSubmit()">
+    <h3>Nowy pomiar</h3>
+
+    <label>
+      Data
+      <input type="date" formControlName="date">
+      @if (form.controls.date.touched && form.controls.date.invalid) {
+        <small class="error">Podaj datę</small>
+      }
+    </label>
+
+    <label>
+      Waga (kg)
+      <input type="number" step="0.1" formControlName="weight">
+      @if (form.controls.weight.touched && form.controls.weight.invalid) {
+        <small class="error">Podaj wagę od 30 do 300 kg</small>
+      }
+    </label>
+
+    <label>
+      Notatka (opcjonalnie)
+      <textarea rows="3" formControlName="notes" placeholder="np. na czczo"></textarea>
+      @if (form.controls.notes.invalid) {
+        <small class="error">Maksymalnie 200 znaków</small>
+      }
+    </label>
+
+    <button type="submit" class="save">Dodaj pomiar</button>
+  </form>
+
+  <div class="box">
+    <h3>Zmiana wagi w czasie (kg)</h3>
+    @if (entries().length > 0) {
+      <app-weight-chart [entries]="sorted()" />
+    } @else {
+      <p>Dodaj pierwszy pomiar, żeby zobaczyć wykres.</p>
+    }
+  </div>
+</div>
+
+@if (entries().length > 0) {
+  <div class="box">
+    <h3>Historia pomiarów</h3>
+    @for (entry of newestFirst(); track entry.id) {
+      <div class="entry">
+        <span>{{ entry.date | date: 'dd.MM.yyyy' }}</span>
+        <b>{{ entry.weight }} kg</b>
+        <span class="notes">{{ entry.notes }}</span>
+        <button type="button" class="delete" (click)="deleteEntry(entry)">Usuń</button>
+      </div>
+    }
+  </div>
+}

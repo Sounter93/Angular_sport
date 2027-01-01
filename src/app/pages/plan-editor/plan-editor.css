@@ -36,3 +36,4 @@ input.ng-invalid.ng-touched { border-color: #dc2626; }
   color: #1e40af;
   font-size: 14px;
 }
+form { max-width: 1000px; }

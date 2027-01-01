@@ -10,15 +10,19 @@ import { WeightPage } from './pages/weight-page/weight-page';
 import { authGuard } from './guards/auth-guard';
 
 export const routes: Routes = [
-  { path: 'login', component: Login },
-  { path: 'register', component: Register },
-  { path: 'plans', component: PlanList, canActivate: [authGuard] },
-  { path: 'plans/new', component: PlanEditor, canActivate: [authGuard] },
-  { path: 'plans/:id', component: PlanDetails, canActivate: [authGuard] },
-  { path: 'plans/:id/edit', component: PlanEditor, canActivate: [authGuard] },
-  { path: 'exercises', component: ExerciseList, canActivate: [authGuard] },
-  { path: 'exercises/:id', component: ExerciseDetails, canActivate: [authGuard] },
-  { path: 'weights', component: WeightPage, canActivate: [authGuard] },
+  { path: 'login', component: Login, data: { title: 'Logowanie' } },
+  { path: 'register', component: Register, data: { title: 'Rejestracja' } },
+
+  { path: 'plans', component: PlanList, canActivate: [authGuard], data: { title: 'Moje plany' } },
+  { path: 'plans/new', component: PlanEditor, canActivate: [authGuard], data: { title: 'Nowy plan' } },
+  { path: 'plans/:id', component: PlanDetails, canActivate: [authGuard], data: { title: 'Plan' } },
+  { path: 'plans/:id/edit', component: PlanEditor, canActivate: [authGuard], data: { title: 'Edycja planu' } },
+
+  { path: 'exercises', component: ExerciseList, canActivate: [authGuard], data: { title: 'Baza ćwiczeń' } },
+  { path: 'exercises/:id', component: ExerciseDetails, canActivate: [authGuard], data: { title: 'Ćwiczenie' } },
+
+  { path: 'weights', component: WeightPage, canActivate: [authGuard], data: { title: 'Waga' } },
+
   { path: '', redirectTo: 'plans', pathMatch: 'full' },
   { path: '**', redirectTo: 'plans' },
 ];
