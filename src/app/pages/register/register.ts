@@ -1,4 +1,4 @@
-import { Component } from '@angular/core';
+import { Component, signal } from '@angular/core';
 import { ReactiveFormsModule, FormGroup, FormControl, Validators } from '@angular/forms';
 import { Router, RouterLink } from '@angular/router';
 import { ApiService } from '../../services/api';
@@ -28,7 +28,7 @@ export class Register {
       validators: [Validators.requiredTrue],
     }),
   });
-
+  usernameTaken = signal(false);
   constructor(private api: ApiService, private router: Router) {}
 
   onSubmit(): void {
@@ -39,8 +39,15 @@ export class Register {
 
     const { username, email, password } = this.form.getRawValue();
 
-    this.api.addUser({ username, email, password }).subscribe(() => {
-      this.router.navigate(['/login']);   // po rej na logowanie
+        this.api.getUsersByName(username).subscribe(users => {
+      if (users.length > 0) {
+        this.usernameTaken.set(true);     // nazwa zajęta: nie zapisuj
+        return;
+      }
+      this.api.addUser({ username, email, password }).subscribe(() => {
+        this.router.navigate(['/login']);
+      });
     });
+
   }
 }

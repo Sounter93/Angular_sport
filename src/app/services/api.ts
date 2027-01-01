@@ -17,6 +17,9 @@ export class ApiService {
     return this.http.get<User[]>(`${this.url}/users`, { params: { username, password } });
   }
 
+  getUsersByName(username: string): Observable<User[]> {
+    return this.http.get<User[]>(`${this.url}/users`, { params: { username } });
+  }
   addUser(user: User): Observable<User> {
     return this.http.post<User>(`${this.url}/users`, user);
   }

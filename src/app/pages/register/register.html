@@ -4,8 +4,11 @@
   <form [formGroup]="form" (ngSubmit)="onSubmit()">
     <label>
       Nazwa użytkownika
-      <input formControlName="username">
+      <input formControlName="username" (input)="usernameTaken.set(false)">
     </label>
+    @if (usernameTaken()) {
+      <small class="error">Ta nazwa jest już zajęta</small>
+    }
     @if (form.controls.username.touched && form.controls.username.errors?.['required']) {
       <small class="error">Pole wymagane</small>
     }
